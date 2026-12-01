@@ -2,7 +2,7 @@
   "private": true,
   "devDependencies": {
     "@tailwindcss/cli": "^4.1.12",
-    "tailwindcss": "^4.1.12"
+    "tailwindcss": "^4.3.5"
   },
   "scripts": {
     "build:css": "tailwindcss -i ./static/css/style.css -o ./static/css/dist/style.css --minify",
